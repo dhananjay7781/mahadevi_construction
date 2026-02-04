@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "mahadevi-construction"
+  },
+  "targets": {
+    "mahadevi-construction": {
+      "hosting": {
+        "mahadeviconstruction": [
+          "mahadeviconstruction"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
